@@ -1,14 +1,14 @@
 ---
-title: NoThanks Privacy Policy
+title: Cookie Banner Blocker Privacy Policy
 ---
 
 # Privacy Policy
 
 *Last updated: 21 December 2026*
 
-NoThanks is a Safari extension for iPhone, iPad and Mac that refuses cookie banners and blocks pop-ups.
+Cookie Banner Blocker (called NoThanks until version 1.5) is a Safari extension for iPhone, iPad and Mac that refuses cookie banners and blocks pop-ups.
 
-**NoThanks does not collect, sell or share any data.**
+**Cookie Banner Blocker does not collect, sell or share any data.**
 
 - There are no accounts, analytics or tracking, and no third-party code.
 - To find banners and pop-ups, the extension reads the pages you open in Safari. This happens on your device, and nothing about the pages you visit is sent anywhere.
@@ -19,7 +19,7 @@ NoThanks is a Safari extension for iPhone, iPad and Mac that refuses cookie bann
   - the addresses of the sites open in your tabs, needed for "Clear data when I leave".
 
   Removing the app removes all of it.
-- If you turn on "Clear data when I leave" for a site, NoThanks deletes that site's cookies and stored data, and leaves one small marker cookie on the site so that it can finish clearing on your next visit. If you turn JavaScript off for a site, that choice is also saved in the site's own storage on your device.
+- If you turn on "Clear data when I leave" for a site, Cookie Banner Blocker deletes that site's cookies and stored data, and leaves one small marker cookie on the site so that it can finish clearing on your next visit. If you turn JavaScript off for a site, that choice is also saved in the site's own storage on your device.
 
 If this policy changes, the new version will be published at this address with a new date.
 
